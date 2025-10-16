@@ -1,0 +1,24 @@
+{
+    "CodeGPT.apiKey": "Ollama",
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "sshOptions": {
+                "port": 22
+            },
+            "driver": "MySQL",
+            "name": "localhost",
+            "database": "e_tender_db",
+            "username": "root",
+            "password": "1234",
+            "connectionTimeout": 30
+        }
+    ]
+}
